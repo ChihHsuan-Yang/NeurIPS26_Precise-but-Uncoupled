@@ -2,6 +2,8 @@
 
 ---
 
+The protocol descriptions below document the July preprint and the released runtime. The primary experiment compares four protocols on 4,181 Omni-MATH problems with GPT-OSS actors. The NeurIPS paper also compares GPT-OSS and Gemma 4 across five math and science benchmarks. The Gemma 3 actor run in the earlier preprint uses a separate sample.
+
 ## Benchmark
 
 **Omni-MATH 2 (filtered)** — 4,181 competition-level mathematics problems in ten
@@ -32,7 +34,7 @@ Licensing: the public cards for Omni-MATH and Omni-MATH-2 both list MIT. See
 | Evaluator / verifier | `openai/gpt-oss-120b` — the same checkpoint, held fixed | all cells |
 | Second actor family | `google/gemma-3-27b-it` | Appendix Table 6, N=835, evaluator still gpt-oss-120b |
 | Replay evaluators | `Meta-Llama-3.1-70B-Instruct`, `gemma-3-27b-it` | robustness replay only |
-| Second family, post-rebuttal matrix | `gemma-4-31b` | 4×2×5 matrix only — **not** in the paper |
+| Second actor in the NeurIPS matrix | `gemma-4-31b` | five-benchmark comparison in the NeurIPS paper |
 
 `openai/gpt-oss-120b` is public and open-weight (Apache-2.0), served through an
 OpenAI-compatible server. **No model was trained or fine-tuned for this work.**

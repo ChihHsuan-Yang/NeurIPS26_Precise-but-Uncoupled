@@ -66,9 +66,7 @@ already do.
 
 ## `make fetch-data` returns HTTP 401
 
-Expected before publication — the dataset is flipped public at the final release step.
-If the paper is published and this persists, open an issue. Track A still works
-without the download: the pinned intermediate and all reference tables ship in-repo.
+Check the public dataset URL and network connection. The offline process table uses the included input and requires no download.
 
 ## Log files or `__pycache__` appear after I run things
 

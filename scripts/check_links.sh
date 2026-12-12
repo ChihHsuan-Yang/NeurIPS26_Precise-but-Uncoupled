@@ -1,17 +1,17 @@
 #!/usr/bin/env bash
-# Re-verify every URL in docs/RELEASE_ARTIFACTS.md.
+# Re-verify every URL in README.md.
 # Anonymous requests only: this checks what a stranger sees, not what you see
 # while logged in. Exit 0 if all reachable, 1 otherwise.
 # Portable to bash 3.2 (macOS default) — no mapfile, no associative arrays.
 set -uo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-DOC="$ROOT/docs/RELEASE_ARTIFACTS.md"
+DOC="$ROOT/README.md"
 [ -f "$DOC" ] || { echo "missing $DOC" >&2; exit 1; }
 
 URLFILE="$(mktemp)"; trap 'rm -f "$URLFILE"' EXIT
 grep -oE 'https://[^ )|`<>]+' "$DOC" | sed 's/[.,]$//' | sort -u > "$URLFILE"
 total=$(wc -l < "$URLFILE" | tr -d ' ')
-echo "checking $total unique URLs from docs/RELEASE_ARTIFACTS.md"
+echo "checking $total unique URLs from README.md"
 echo
 
 # Positive control: a URL that must resolve. If this fails, the network or the

@@ -45,22 +45,7 @@ Lands in `data/hf/NeurIPS26_Precise-but-Uncoupled/` (gitignored). Contains the
 trajectory and message parquet files the transition pipeline consumes, plus the
 derived tables.
 
-### A 401 before publication is expected
-
-The dataset is built private and flipped public at the final release step. If you
-are reading the published paper and `make fetch-data` still 401s, the flip has not
-happened — please open a GitHub issue. `fetch_data.sh` detects this case and says so
-rather than printing a raw stack trace.
-
-### Do not chase the internal upstream
-
-Provenance documents mention an internal dataset used during the authors' own
-analysis. It is **private and returns 401 to anonymous users**. It is referenced for
-traceability only, never as a download instruction. This release is deliberately
-**self-contained**: everything Track A needs either ships here or comes from the
-public dataset above.
-
----
+All files required for the offline process table are included in this repository.
 
 ## 3. Regenerating the transition intermediate (optional)
 

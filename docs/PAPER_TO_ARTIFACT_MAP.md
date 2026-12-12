@@ -1,5 +1,7 @@
 # Paper → artifact map
 
+The numbered figures and tables below refer to the July arXiv preprint. The NeurIPS paper uses the five-benchmark process and outcome matrices.
+
 For each table and figure: the claim, the data behind it, the command that
 rebuilds it, whether it needs model calls, and whether it is a primary result or
 robustness evidence.
@@ -131,9 +133,9 @@ the paper. See [LIMITATIONS.md](LIMITATIONS.md) §3.2.
 
 ---
 
-## Post-rebuttal robustness: the 2×5 symmetric audit
+## Cross-setting evidence: the 2×5 symmetric audit
 
-**Not a table in the paper.** This is the post-rebuttal evidence that the
+The NeurIPS paper reports these cross-setting results. The
 precision/uptake separation is broad.
 
 | | |
