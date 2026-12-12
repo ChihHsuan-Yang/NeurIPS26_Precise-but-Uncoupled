@@ -270,12 +270,12 @@
 </header>
 <main id="main">
 <section class="reading" id="reviewer-agent" aria-labelledby="about-title">
-<h2 id="about-title">How can you tell if a reviewer agent helps?</h2>
-<p>In the multi-agent system (MAS) we tested, a planner proposes a plan, an executor writes an answer, and a reviewer agent asks for a revision or approves the answer. To evaluate the reviewer, follow a revision request through the conversation. Was the original answer wrong? Did the executor change it? Was the next answer correct?</p>
-<table><caption>Where GPT-OSS requested revisions and what happened next on Omni-MATH</caption>
-<thead><tr><th scope="col">What the trace shows</th><th scope="col">Observed rate</th></tr></thead>
-<tbody><tr><td>Revision requests directed at a wrong answer</td><td>1,992 / 2,663 (74.8%)</td></tr>
-<tr><td>Correct replies when an agent answered a revision request on a wrong answer before a system update, and the reply had a correctness label</td><td>13 / 362 (3.6%)</td></tr></tbody></table>
+<h2 id="about-title">Should one agent review the answer, or should the team discuss it?</h2>
+<p>When building a multi-agent system, you can give one agent the job of checking another’s answer. You can also let peers discuss a shared answer and propose revisions. Both designs aim to catch mistakes. To compare them, we follow error detection through to the next reply. When an agent asks for a revision, is the answer actually wrong? When it is wrong, does the next agent fix it?</p>
+<table><caption>Error detection and correction on Omni-MATH with GPT-OSS agents</caption>
+<thead><tr><th scope="col">What happened?</th><th scope="col">Dedicated reviewer</th><th scope="col">Peer discussion</th></tr></thead>
+<tbody><tr><td>Revision requests that flagged an actual error</td><td>1,992 / 2,663 (74.8%)</td><td>1,742 / 3,244 (53.7%)</td></tr>
+<tr><td>Correct next replies after a flagged error, among labeled replies before a system update</td><td>13 / 362 (3.6%)</td><td>16 / 445 (3.6%)</td></tr></tbody></table>
 <p class="detail-links"><a href="https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled#reproduce-the-process-table">Reproduce the table ↗</a><a href="https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled">Explore the review traces ↗</a></p>
 </section>
 <section class="reading" id="science-results" aria-labelledby="science-title">
