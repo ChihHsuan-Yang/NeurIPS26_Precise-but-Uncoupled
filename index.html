@@ -4,25 +4,22 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Precise but Uncoupled — Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning</title>
-<meta name="description" content="Project page for the preprint &quot;Precise but Uncoupled&quot; (arXiv:2607.15388, cs.AI). On 4,181 Omni-MATH problems with matched gpt-oss-120b actors, reviewer detection quality and successful critique uptake are empirically separable: a planner-executor-reviewer pipeline has the more precise reviewer (0.861 vs 0.644) yet verified useful critique changes its next candidate far less often.">
-<meta name="author" content="Chih-Hsuan Yang, Jingyan Jiang, Vikram Vasudevan, Cheng-Hau Yang, Huihuo Zheng, Le Chen, Eliu A. Huerta, Venkatram Vishwanath, Ian T. Foster, Rajeev Thakur">
+<meta name="description" content="Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.">
+<meta name="author" content="Chih-Hsuan Yang, Jingyan Jiang, Vikram Vasudevan, Cheng-Hau Yang, Huihuo Zheng, Benoit Cote, Le Chen, Eliu A. Huerta, Venkatram Vishwanath, Ian T. Foster, Rajeev Thakur">
 <link rel="canonical" href="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Precise but Uncoupled">
 <meta property="og:title" content="Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning">
-<meta property="og:description" content="On 4,181 verifier-grounded Omni-MATH problems with matched gpt-oss-120b actors, reviewer detection quality and successful critique uptake are empirically separable. Accepted to NeurIPS 2026 (Main Track). arXiv:2607.15388 [cs.AI].">
+<meta property="og:description" content="Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.">
 <meta property="og:url" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">
-<meta property="og:image" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/static/og-card.png">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Title card: Precise but Uncoupled, arXiv:2607.15388. Three figures: reviewer precision 0.861; useful critique changes the next candidate 0.336; reviewer-guided repair 0.051.">
 
+<meta property="og:image" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/static/og-card.png">
+<meta property="og:image:alt" content="NeurIPS 2026 paper title, authors and question about reviewer agents and peer discussion">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning">
-<meta name="twitter:description" content="Reviewer detection quality and successful critique uptake are empirically separable. 4,181 Omni-MATH problems, matched gpt-oss-120b actors. Accepted to NeurIPS 2026 (Main Track). arXiv:2607.15388 [cs.AI].">
 <meta name="twitter:image" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/static/og-card.png">
-<meta name="twitter:image:alt" content="Title card: Precise but Uncoupled, arXiv:2607.15388. Three figures: reviewer precision 0.861; useful critique changes the next candidate 0.336; reviewer-guided repair 0.051.">
+<meta name="twitter:title" content="Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning">
+<meta name="twitter:description" content="Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.">
 
 <meta name="keywords" content="Precise but Uncoupled,reviewer precision,critique uptake,multi-agent math reasoning,multi-agent systems,LLM agents,Omni-MATH,gpt-oss-120b,Chih-Hsuan Yang,Bella Yang,Argonne National Laboratory,NeurIPS 2026">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -35,21 +32,21 @@
 <meta name="citation_author" content="Vasudevan, Vikram">
 <meta name="citation_author" content="Yang, Cheng-Hau">
 <meta name="citation_author" content="Zheng, Huihuo">
+<meta name="citation_author" content="Cote, Benoit">
 <meta name="citation_author" content="Chen, Le">
 <meta name="citation_author" content="Huerta, Eliu A.">
 <meta name="citation_author" content="Vishwanath, Venkatram">
 <meta name="citation_author" content="Foster, Ian T.">
 <meta name="citation_author" content="Thakur, Rajeev">
-<meta name="citation_publication_date" content="2026/07/16">
-<meta name="citation_arxiv_id" content="2607.15388">
-<meta name="citation_doi" content="10.48550/arXiv.2607.15388">
-<meta name="citation_pdf_url" content="https://arxiv.org/pdf/2607.15388">
-<meta name="citation_abstract_html_url" content="https://arxiv.org/abs/2607.15388">
+<meta name="citation_publication_date" content="2026">
+<meta name="citation_conference_title" content="Advances in Neural Information Processing Systems">
+<meta name="citation_pdf_url" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/paper.pdf">
+<meta name="citation_abstract_html_url" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">
 
 <link rel="icon" href="static/favicon.svg" type="image/svg+xml">
 <link rel="icon" href="static/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="apple-touch-icon" href="static/apple-touch-icon.png">
-<link rel="stylesheet" href="static/paper.css?v=20261030b">
+<link rel="stylesheet" href="static/paper.css?v=20261211">
 <script type="application/ld+json">
 {
  "@context": "https://schema.org",
@@ -107,6 +104,14 @@
     },
     {
      "@type": "Person",
+     "name": "Benoit Cote",
+     "affiliation": {
+      "@type": "Organization",
+      "name": "Argonne National Laboratory"
+     }
+    },
+    {
+     "@type": "Person",
      "name": "Le Chen",
      "affiliation": {
       "@type": "Organization",
@@ -146,41 +151,45 @@
      }
     }
    ],
-   "datePublished": "2026-07-16",
-   "identifier": "arXiv:2607.15388",
+   "datePublished": "2026",
    "sameAs": [
-    "https://arxiv.org/abs/2607.15388",
-    "https://doi.org/10.48550/arXiv.2607.15388"
+    "https://neurips.cc/virtual/2026/poster/152264"
    ],
    "url": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/",
    "mainEntityOfPage": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/",
    "creativeWorkStatus": "Published",
-   "publication": {
-    "@type": "PublicationEvent",
-    "name": "Conference on Neural Information Processing Systems (NeurIPS) 2026",
-    "startDate": "2026"
-   },
-   "abstract": "Reviewer detection quality and successful critique uptake are empirically separable: a multi-agent protocol can identify errors accurately and still fail to incorporate the critique into the next candidate or convert it into a successful repair.",
-   "keywords": "multi-agent systems, large language models, mathematical reasoning, agent evaluation, critique uptake",
-   "codeRepository": "https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled",
-   "isBasedOn": "https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled",
+   "abstract": "An accurate reviewer can identify a wrong answer without helping the system fix it. We study this separation in multi-agent reasoning by measuring three stages: reviewer detection, subsequent answer change, and successful repair. Our primary experiment compares four protocols on 4,181 Omni-MATH problems; additional analyses cover two actor families and five math and science benchmarks. With GPT-OSS actors on Omni-MATH, a planner–executor–reviewer pipeline (PER) reaches 85.2% final accuracy, compared with 89.2% for broadcast deliberation. A trace audit finds that 74.8% of PER revision requests target wrong answers. Among the next actor responses to such requests with correctness labels, only 3.6% are correct. We distinguish these immediate actor responses from system updates to the shared candidate, which produce different uptake statistics. Cross-setting results show that protocol rankings vary; evaluator replays and independent executions check the primary outcome comparison. The practical takeaway is to evaluate corrective feedback through detection, answer response, and verified repair, with the transition and denominator specified at each stage.",
+   "keywords": [
+    "multi-agent collaboration",
+    "reviewer agents",
+    "peer discussion",
+    "mathematical reasoning",
+    "scientific reasoning",
+    "agent evaluation"
+   ],
    "associatedMedia": {
     "@type": "Dataset",
     "name": "NeurIPS26 Precise but Uncoupled — protocol traces and process metrics",
     "url": "https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled",
     "license": "https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled/blob/main/LICENSE"
    },
-   "isPartOf": {
-    "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#webpage"
+   "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#article",
+   "encoding": {
+    "@type": "MediaObject",
+    "encodingFormat": "application/pdf",
+    "contentUrl": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/paper.pdf"
    },
-   "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#article"
+   "isPartOf": {
+    "@type": "CreativeWorkSeries",
+    "name": "Advances in Neural Information Processing Systems"
+   }
   },
   {
    "@type": "WebPage",
    "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#webpage",
    "url": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/",
    "name": "Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning",
-   "description": "Reviewer detection quality and successful critique uptake are empirically separable: a multi-agent protocol can identify errors accurately and still fail to incorporate the critique into the next candidate or convert it into a successful repair.",
+   "description": "Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.",
    "inLanguage": "en",
    "about": {
     "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#article"
@@ -223,7 +232,7 @@
 <body>
 <a class="skip" href="#main">Skip to content</a>
 <header class="hero" id="top">
-<p class="venue">Accepted to NeurIPS 2026 · Main Track</p>
+<p class="venue">NeurIPS 2026 · Main Track</p>
 <h1>Precise but Uncoupled</h1>
 <p class="subtitle">Reviewer Precision Does Not Guarantee Critique Uptake<br class="desktop-break"> in Multi-Agent Math Reasoning</p>
 <p class="authors">
@@ -232,6 +241,7 @@
       <span class="au">Vikram Vasudevan<sup>2</sup></span>,
       <span class="au">Cheng-Hau Yang<sup>1</sup></span>,
       <span class="au">Huihuo Zheng<sup>1</sup></span>,
+      <span class="au">Benoit Cote<sup>1</sup></span>,
       <span class="au">Le Chen<sup>1</sup></span>,
       <span class="au">Eliu A. Huerta<sup>1,3</sup></span>,
       <span class="au">Venkatram Vishwanath<sup>1</sup></span>,
@@ -245,42 +255,32 @@
       <span><sup>&#42;</sup>Corresponding author</span>
     </p>
 <nav class="resources" aria-label="Paper resources">
-    <a class="resource" href="https://arxiv.org/pdf/2607.15388" aria-label="Paper — arXiv PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h4M10 12h5M10 16h5"/></svg>Paper</a>
-<a class="resource" href="https://arxiv.org/abs/2607.15388" aria-label="Archive — arXiv"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v5H4zM6 9v11h12V9M10 13h4"/></svg>Archive</a>
+    <a class="resource" href="paper.pdf" aria-label="Paper — NeurIPS author PDF"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 3h7l4 4v14H7z"/><path d="M14 3v5h4M10 12h5M10 16h5"/></svg>Paper</a>
+<a class="resource" href="https://neurips.cc/virtual/2026/poster/152264" aria-label="NeurIPS conference record"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4h16v5H4zM6 9v11h12V9M10 13h4"/></svg>NeurIPS</a>
 <a class="resource" href="https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled" ><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m8 7-5 5 5 5m8-10 5 5-5 5M14 4l-4 16"/></svg>Code</a>
 <a class="resource" href="https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled" ><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3"/><path d="M4 5v14c0 4 16 4 16 0V5M4 12c0 4 16 4 16 0"/></svg>Data</a>
   </nav>
 </header>
 <main id="main">
-<section class="overview" aria-label="Research overview">
-<figure>
-<a class="figure-link" href="static/figures/fig_inner_loop_coupling.svg" aria-label="Open the overview figure at full resolution"><img src="static/figures/fig_inner_loop_coupling.svg" width="1425" height="490" alt="Two panels. Left, a stacked bar chart of inner-loop failure modes over wrong-initial-candidate cases: PER splits 11% repair, 49% neglect, 40% try-but-fail, while broadcast splits 26% repair, 26% neglect, 48% try-but-fail — 2.3 times more neglect under PER. Right, a grouped bar chart of five metrics for PER and broadcast: precision 0.86 versus 0.64, recall 0.75 versus 0.87, CouplingRate 0.34 versus 0.93, guided repair 0.05 versus 0.29, misleading resistance 0.92 versus 0.71. A shaded box marks CouplingRate and guided repair as the coupling gap."></a>
-<a class="figure-full" href="static/figures/fig_inner_loop_coupling.svg">View full-size figure ↗</a>
-<figcaption>A more precise reviewer does not guarantee better critique uptake or repair.<span class="figure-note">On Omni-MATH, PER has higher reviewer precision but lower uptake and reviewer-guided repair than broadcast. This protocol comparison does not isolate a causal mechanism.</span></figcaption>
-</figure>
+<section class="reading" aria-labelledby="about-title">
+<h2 id="about-title">When does a reviewer help a team fix its answer?</h2>
+<p>In multi-agent collaboration for math and science, teams can assign a reviewer or let peers discuss their answers. We trace whether agents change a wrong answer after feedback. On 4,181 Omni-MATH problems with GPT-OSS agents, the planner–executor–reviewer team solved 85.2%, and peers discussing their answers solved 89.2%. The ordering varies across settings.</p>
+<table><caption>Following a revision request in the dedicated-reviewer team on Omni-MATH</caption>
+<thead><tr><th scope="col">What the trace shows</th><th scope="col">Observed rate</th></tr></thead>
+<tbody><tr><td>Revision requests directed at a wrong answer</td><td>1,992 / 2,663 (74.8%)</td></tr>
+<tr><td>Correct next actor answers among eligible, labeled follow-ups to requests on a wrong answer</td><td>13 / 362 (3.6%)</td></tr></tbody></table>
+<p class="detail-links"><a href="https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled#reproduce-the-process-table">Reproduce the table ↗</a><a href="https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled">Explore the data ↗</a></p>
 </section>
-<section class="reading" id="abstract" aria-labelledby="about-title">
-<h2>When does correct critique lead to repair?</h2>
-<p>We compare multi-agent protocols on 4,181 verifier-grounded Omni-MATH problems with matched gpt-oss-120b actors. The planner–executor–reviewer pipeline has a more precise reviewer than broadcast deliberation, yet verified useful critique changes its next candidate much less often. Detection, uptake, and successful repair are empirically separable: evaluating a reviewer alone can miss whether the system acts on its feedback. Within-PER interventions provide directional evidence about feedback delivery, without establishing an isolated causal mechanism.</p>
-<p class="detail-links"><a href="https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled#readme">Reproduction &amp; release notes ↗</a><a href="https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled">Dataset &amp; terms ↗</a></p>
-<p class="release-note">Release note: the legacy token and model-call cost figures in arXiv v1 are invalid and withdrawn; accuracy and review-transition results are unaffected. See the repository for artifact coverage and reproduction limits.</p>
-</section>
+<section class="reading" id="abstract" aria-labelledby="abstract-heading"><h2 id="abstract-heading">Abstract</h2><p>An accurate reviewer can identify a wrong answer without helping the system fix it. We study this separation in multi-agent reasoning by measuring three stages: reviewer detection, subsequent answer change, and successful repair. Our primary experiment compares four protocols on 4,181 Omni-MATH problems; additional analyses cover two actor families and five math and science benchmarks. With GPT-OSS actors on Omni-MATH, a planner–executor–reviewer pipeline (PER) reaches 85.2% final accuracy, compared with 89.2% for broadcast deliberation. A trace audit finds that 74.8% of PER revision requests target wrong answers. Among the next actor responses to such requests with correctness labels, only 3.6% are correct. We distinguish these immediate actor responses from system updates to the shared candidate, which produce different uptake statistics. Cross-setting results show that protocol rankings vary; evaluator replays and independent executions check the primary outcome comparison. The practical takeaway is to evaluate corrective feedback through detection, answer response, and verified repair, with the transition and denominator specified at each stage.</p></section>
 <section class="reading citation" id="citation" aria-labelledby="cite-title">
 <div class="section-heading"><h2 id="cite-title">Citation</h2><a href="static/citation.bib" download>Download BibTeX ↗</a></div>
-<p>Chih-Hsuan Yang et al. <em>Precise but Uncoupled.</em> arXiv preprint, 2026.<br><a href="https://doi.org/10.48550/arXiv.2607.15388">doi:10.48550/arXiv.2607.15388</a></p>
-<details><summary>BibTeX</summary><pre id="bibtex"><code>@misc{yang2026preciseuncoupled,
-  title         = {Precise but Uncoupled: Reviewer Precision Does Not Guarantee
-                   Critique Uptake in Multi-Agent Math Reasoning},
-  author        = {Yang, Chih-Hsuan and Jiang, Jingyan and Vasudevan, Vikram and
-                   Yang, Cheng-Hau and Zheng, Huihuo and Chen, Le and
-                   Huerta, Eliu A. and Vishwanath, Venkatram and
-                   Foster, Ian T. and Thakur, Rajeev},
-  year          = {2026},
-  eprint        = {2607.15388},
-  archivePrefix = {arXiv},
-  primaryClass  = {cs.AI},
-  doi           = {10.48550/arXiv.2607.15388},
-  url           = {https://arxiv.org/abs/2607.15388}
+<p>Chih-Hsuan Yang et al. <em>Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning.</em> NeurIPS 2026. <a href="https://neurips.cc/virtual/2026/poster/152264">Conference record</a> · <a href="https://arxiv.org/abs/2607.15388">Earlier arXiv preprint</a></p>
+<details><summary>BibTeX</summary><pre id="bibtex"><code>@inproceedings{yang2026preciseuncoupled,
+  title = {Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning},
+  author = {Yang, Chih-Hsuan and Jiang, Jingyan and Vasudevan, Vikram and Yang, Cheng-Hau and Zheng, Huihuo and Cote, Benoit and Chen, Le and Huerta, Eliu A. and Vishwanath, Venkatram and Foster, Ian T. and Thakur, Rajeev},
+  booktitle = {Advances in Neural Information Processing Systems},
+  year = {2026},
+  url = {https://neurips.cc/virtual/2026/poster/152264}
 }</code></pre>
 <button type="button" class="copy" data-copy="bibtex">Copy BibTeX</button><span class="copy-status" role="status" aria-live="polite"></span></details>
 </section>

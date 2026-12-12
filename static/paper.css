@@ -48,3 +48,8 @@ footer.reading { padding-top:38px; padding-bottom:35px; font-size:12px; color:va
 .figure-full { display:block; width:max-content; margin:10px auto 0; font-size:12px; }
 
 .release-note { font: 14px/1.65 system-ui, sans-serif; color: #555; }
+
+.reading table { width:100%; border-collapse:collapse; font-size:.94em; }
+.reading caption { text-align:left; margin-bottom:.5em; font-weight:600; }
+.reading :is(td,th) { text-align:left; vertical-align:top; padding:.6em .4em; border-bottom:1px solid var(--rule); }
+.reading :is(td,th):last-child { width:30%; }
