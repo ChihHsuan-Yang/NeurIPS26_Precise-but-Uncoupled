@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="google-site-verification" content="VrZ8CbMk53_PfZj9zlKeSwSbUPrE2h91LoKjTBg6oAI">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Multi-agent collaboration in math and science | Precise but Uncoupled</title>
+<title>Should we have a specific review agent? | Precise but Uncoupled</title>
 <meta name="description" content="When do reviewer agents help a team fix a wrong answer? Explore multi-agent collaboration across five math and science benchmarks, with code and review traces.">
 <meta name="author" content="Chih-Hsuan Yang, Jingyan Jiang, Vikram Vasudevan, Cheng-Hau Yang, Huihuo Zheng, Benoit Cote, Le Chen, Eliu A. Huerta, Venkatram Vishwanath, Ian T. Foster, Rajeev Thakur">
 <link rel="alternate" type="application/x-bibtex" title="NeurIPS paper citation" href="static/citation.bib">
@@ -12,7 +12,7 @@
 
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Precise but Uncoupled">
-<meta property="og:title" content="Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning">
+<meta property="og:title" content="Should we have a specific review agent? | Precise but Uncoupled">
 <meta property="og:description" content="When do reviewer agents help a team fix a wrong answer? Explore multi-agent collaboration across five math and science benchmarks, with code and review traces.">
 <meta property="og:url" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">
 
@@ -20,7 +20,7 @@
 <meta property="og:image:alt" content="NeurIPS 2026 paper title, authors and question about reviewer agents and peer discussion">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/static/og-card.png">
-<meta name="twitter:title" content="Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning">
+<meta name="twitter:title" content="Should we have a specific review agent? | Precise but Uncoupled">
 <meta name="twitter:description" content="When do reviewer agents help a team fix a wrong answer? Explore multi-agent collaboration across five math and science benchmarks, with code and review traces.">
 
 <meta name="keywords" content="Precise but Uncoupled,reviewer precision,critique uptake,multi-agent math reasoning,multi-agent systems,LLM agents,Omni-MATH,gpt-oss-120b,Chih-Hsuan Yang,Bella Yang,Argonne National Laboratory,NeurIPS 2026">
@@ -241,8 +241,8 @@
 <a class="skip" href="#main">Skip to content</a>
 <header class="hero" id="top">
 <p class="venue">NeurIPS 2026 · Main Track</p>
-<h1>Precise but Uncoupled</h1>
-<p class="subtitle">Reviewer Precision Does Not Guarantee Critique Uptake<br class="desktop-break"> in Multi-Agent Math Reasoning</p>
+<h1>Should we have a specific review agent?</h1>
+<p class="subtitle">We compare a dedicated reviewer with peer discussion and track whether the next answer fixes the error.</p>
 <p class="authors">
       <span class="au"><a href="https://chihhsuan-yang.github.io/" title="Chih-Hsuan (Bella) Yang — personal research homepage">Chih-Hsuan Yang</a><sup>1,&#42;</sup></span>,
       <span class="au">Jingyan Jiang<sup>1</sup></span>,
@@ -271,7 +271,7 @@
 </header>
 <main id="main">
 <section class="reading" id="reviewer-agent" aria-labelledby="about-title">
-<h2 id="about-title">Should one agent review the answer, or should the team discuss it?</h2>
+<h2 id="about-title">What happens after an agent flags an error?</h2>
 <p>When building a multi-agent system, you can give one agent the job of checking another’s answer. You can also let peers discuss a shared answer and propose revisions. Both designs aim to catch mistakes. To compare them, we follow error detection through to the next reply. When an agent asks for a revision, is the answer actually wrong? When it is wrong, does the next agent fix it?</p>
 <table><caption>Error detection and correction on Omni-MATH with GPT-OSS agents</caption>
 <thead><tr><th scope="col">What happened?</th><th scope="col">Dedicated reviewer</th><th scope="col">Peer discussion</th></tr></thead>
@@ -285,6 +285,10 @@
 <p class="detail-links"><a href="paper.pdf#page=5">Compare all five benchmarks in Table 3 ↗</a></p>
 </section>
 <section class="reading" id="abstract" aria-labelledby="abstract-heading"><h2 id="abstract-heading">Abstract</h2><p>An accurate reviewer can identify a wrong answer without helping the system fix it. We study this separation in multi-agent reasoning by measuring three stages: reviewer detection, subsequent answer change, and successful repair. Our primary experiment compares four protocols on 4,181 Omni-MATH problems; additional analyses cover two actor families and five math and science benchmarks. With GPT-OSS actors on Omni-MATH, a planner–executor–reviewer pipeline (PER) reaches 85.2% final accuracy, compared with 89.2% for broadcast deliberation. A trace audit finds that 74.8% of PER revision requests target wrong answers. Among the next actor responses to such requests with correctness labels, only 3.6% are correct. We distinguish these immediate actor responses from system updates to the shared candidate, which produce different uptake statistics. Cross-setting results show that protocol rankings vary; evaluator replays and independent executions check the primary outcome comparison. The practical takeaway is to evaluate corrective feedback through detection, answer response, and verified repair, with the transition and denominator specified at each stage.</p></section>
+<section class="reading" id="related" aria-labelledby="related-title">
+  <h2 id="related-title">Related work</h2>
+  <p>If you are deciding whether to use a team in the first place, <a href="https://chihhsuan-yang.github.io/EMNLP_Cost-Aware-Protocol-Routing/">Cost-Aware Protocol Routing</a> compares the accuracy and token cost of direct solving and collaboration. If a reviewer also controls when the team submits, <a href="https://chihhsuan-yang.github.io/AAMAS2027-AgentProtocols/">Beyond Division of Labor</a> examines how that decision affects access to feedback after a wrong answer.</p>
+</section>
 <section class="reading citation" id="citation" aria-labelledby="cite-title">
 <div class="section-heading"><h2 id="cite-title">Citation</h2><a href="static/citation.bib" download>Download BibTeX ↗</a></div>
 <p>Chih-Hsuan Yang et al. <em>Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning.</em> NeurIPS 2026. <a href="https://neurips.cc/virtual/2026/poster/152264">Conference record</a> · <a href="https://arxiv.org/abs/2607.15388">Earlier arXiv preprint</a></p>
@@ -300,7 +304,7 @@
 </main>
 <footer class="reading">
 <p>This research used resources of the Argonne Leadership Computing Facility, a U.S. Department of Energy (DOE) Office of Science user facility at Argonne National Laboratory (ANL) operated under Contract No.&nbsp;DE-AC02-06CH11357. The work was also supported under the same contract by the DOE Office of Science's Advanced Scientific Computing Research Program and by Laboratory Directed Research and Development (LDRD) funding from ANL, provided by the Director, DOE Office of Science.</p>
-<div class="footer-links"><span><a href="https://chihhsuan-yang.github.io/">Research homepage</a> · <a href="mailto:bellayang@anl.gov">Contact</a></span><a href="#top">Back to top ↑</a></div>
+<div class="footer-links"><span><a href="https://chihhsuan-yang.github.io/">Bella Yang’s research homepage</a> · <a href="mailto:bellayang@anl.gov">Contact</a></span><a href="#top">Back to top ↑</a></div>
 </footer>
 <script src="static/paper.js" defer></script>
 </body>
