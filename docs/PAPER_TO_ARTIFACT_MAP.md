@@ -2,6 +2,16 @@
 
 The numbered figures and tables below refer to the July arXiv preprint. The NeurIPS paper uses the five-benchmark process and outcome matrices.
 
+## NeurIPS paper
+
+| Result | Released evidence |
+|---|---|
+| Primary GPT-OSS final accuracy on Omni-MATH | Use the public dataset’s `outcomes` table, selecting the Omni-MATH competition slice and GPT-OSS actors. Average final correctness by protocol over 4,181 problems. |
+| Review decisions and immediate actor replies | Run `make reproduce-analysis`. The resulting [process table](../results/derived_tables/matrix_2x5_precise_uncoupled_strict.csv) gives denominators and rates by benchmark, actor and protocol. |
+| Differences across math and science tasks | Compare the ten benchmark-by-actor settings separately. Use the public dataset’s [data dictionary](https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled/blob/main/docs/data_dictionary.md) for eligibility and missing labels. |
+
+## July preprint artifacts
+
 For each table and figure: the claim, the data behind it, the command that
 rebuilds it, whether it needs model calls, and whether it is a primary result or
 robustness evidence.
