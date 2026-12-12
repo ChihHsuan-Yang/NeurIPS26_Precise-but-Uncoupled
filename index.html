@@ -4,8 +4,8 @@
 <meta charset="utf-8">
 <meta name="google-site-verification" content="VrZ8CbMk53_PfZj9zlKeSwSbUPrE2h91LoKjTBg6oAI">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Precise but Uncoupled — Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning</title>
-<meta name="description" content="Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.">
+<title>Multi-agent collaboration in math and science | Precise but Uncoupled</title>
+<meta name="description" content="When do reviewer agents help a team fix a wrong answer? Explore multi-agent collaboration across five math and science benchmarks, with code and review traces.">
 <meta name="author" content="Chih-Hsuan Yang, Jingyan Jiang, Vikram Vasudevan, Cheng-Hau Yang, Huihuo Zheng, Benoit Cote, Le Chen, Eliu A. Huerta, Venkatram Vishwanath, Ian T. Foster, Rajeev Thakur">
 <link rel="alternate" type="application/x-bibtex" title="NeurIPS paper citation" href="static/citation.bib">
 <link rel="canonical" href="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">
@@ -13,7 +13,7 @@
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Precise but Uncoupled">
 <meta property="og:title" content="Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning">
-<meta property="og:description" content="Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.">
+<meta property="og:description" content="When do reviewer agents help a team fix a wrong answer? Explore multi-agent collaboration across five math and science benchmarks, with code and review traces.">
 <meta property="og:url" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">
 
 <meta property="og:image" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/static/og-card.png">
@@ -21,7 +21,7 @@
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/static/og-card.png">
 <meta name="twitter:title" content="Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning">
-<meta name="twitter:description" content="Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.">
+<meta name="twitter:description" content="When do reviewer agents help a team fix a wrong answer? Explore multi-agent collaboration across five math and science benchmarks, with code and review traces.">
 
 <meta name="keywords" content="Precise but Uncoupled,reviewer precision,critique uptake,multi-agent math reasoning,multi-agent systems,LLM agents,Omni-MATH,gpt-oss-120b,Chih-Hsuan Yang,Bella Yang,Argonne National Laboratory,NeurIPS 2026">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1">
@@ -169,12 +169,6 @@
     "scientific reasoning",
     "agent evaluation"
    ],
-   "associatedMedia": {
-    "@type": "Dataset",
-    "name": "NeurIPS26 Precise but Uncoupled — protocol traces and process metrics",
-    "url": "https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled",
-    "license": "https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled/blob/main/LICENSE"
-   },
    "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#article",
    "encoding": {
     "@type": "MediaObject",
@@ -184,6 +178,17 @@
    "isPartOf": {
     "@type": "CreativeWorkSeries",
     "name": "Advances in Neural Information Processing Systems"
+   },
+   "isBasedOn": {
+    "@type": "Dataset",
+    "name": "NeurIPS26 Precise but Uncoupled — protocol traces and process metrics",
+    "url": "https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled",
+    "license": "https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled/blob/main/LICENSE",
+    "description": "Problem-solving traces from four collaboration protocols across five math and science benchmarks. The data link reviewer decisions to the next answer and its correctness.",
+    "creator": {
+     "@type": "Organization",
+     "name": "Argonne National Laboratory"
+    }
    }
   },
   {
@@ -191,7 +196,7 @@
    "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#webpage",
    "url": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/",
    "name": "Precise but Uncoupled: Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning",
-   "description": "Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.",
+   "description": "When do reviewer agents help a team fix a wrong answer? Explore multi-agent collaboration across five math and science benchmarks, with code and review traces.",
    "inLanguage": "en",
    "about": {
     "@id": "https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#article"
@@ -265,13 +270,13 @@
 </header>
 <main id="main">
 <section class="reading" aria-labelledby="about-title">
-<h2 id="about-title">When does a reviewer help a team fix its answer?</h2>
-<p>In multi-agent collaboration for math and science, teams can assign a reviewer or let peers discuss their answers. We trace whether agents change a wrong answer after feedback. On 4,181 Omni-MATH problems with GPT-OSS agents, the planner–executor–reviewer team solved 85.2%, and peers discussing their answers solved 89.2%. The ordering varies across settings.</p>
+<h2 id="about-title">When do reviewer agents help a team fix its answer?</h2>
+<p>We compare two ways to organize multi-agent collaboration on math and science problems: give one agent the job of reviewing answers, or let peers discuss their solutions. We track whether feedback changes a wrong answer and whether the new answer is correct. On 4,181 Omni-MATH problems with GPT-OSS agents, the planner–executor–reviewer team solved 85.2%, and peers discussing their answers solved 89.2%. The ordering varies across settings.</p>
 <table><caption>Following a revision request in the dedicated-reviewer team on Omni-MATH</caption>
 <thead><tr><th scope="col">What the trace shows</th><th scope="col">Observed rate</th></tr></thead>
 <tbody><tr><td>Revision requests directed at a wrong answer</td><td>1,992 / 2,663 (74.8%)</td></tr>
 <tr><td>Correct replies when an agent answered a revision request on a wrong answer before a system update, and the reply had a correctness label</td><td>13 / 362 (3.6%)</td></tr></tbody></table>
-<p class="detail-links"><a href="https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled#reproduce-the-process-table">Reproduce the table ↗</a><a href="https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled">Explore the data ↗</a></p>
+<p class="detail-links"><a href="https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled#reproduce-the-process-table">Reproduce the table ↗</a><a href="https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled">Explore the review traces ↗</a></p>
 </section>
 <section class="reading" id="abstract" aria-labelledby="abstract-heading"><h2 id="abstract-heading">Abstract</h2><p>An accurate reviewer can identify a wrong answer without helping the system fix it. We study this separation in multi-agent reasoning by measuring three stages: reviewer detection, subsequent answer change, and successful repair. Our primary experiment compares four protocols on 4,181 Omni-MATH problems; additional analyses cover two actor families and five math and science benchmarks. With GPT-OSS actors on Omni-MATH, a planner–executor–reviewer pipeline (PER) reaches 85.2% final accuracy, compared with 89.2% for broadcast deliberation. A trace audit finds that 74.8% of PER revision requests target wrong answers. Among the next actor responses to such requests with correctness labels, only 3.6% are correct. We distinguish these immediate actor responses from system updates to the shared candidate, which produce different uptake statistics. Cross-setting results show that protocol rankings vary; evaluator replays and independent executions check the primary outcome comparison. The practical takeaway is to evaluate corrective feedback through detection, answer response, and verified repair, with the transition and denominator specified at each stage.</p></section>
 <section class="reading citation" id="citation" aria-labelledby="cite-title">
