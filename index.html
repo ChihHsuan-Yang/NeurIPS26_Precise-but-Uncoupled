@@ -7,6 +7,7 @@
 <title>Precise but Uncoupled — Reviewer Precision Does Not Guarantee Critique Uptake in Multi-Agent Math Reasoning</title>
 <meta name="description" content="Does a dedicated reviewer help a team of AI agents fix wrong answers? Compare reviewer agents and peer discussion on math and science reasoning tasks.">
 <meta name="author" content="Chih-Hsuan Yang, Jingyan Jiang, Vikram Vasudevan, Cheng-Hau Yang, Huihuo Zheng, Benoit Cote, Le Chen, Eliu A. Huerta, Venkatram Vishwanath, Ian T. Foster, Rajeev Thakur">
+<link rel="alternate" type="application/x-bibtex" title="NeurIPS paper citation" href="static/citation.bib">
 <link rel="canonical" href="https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/">
 
 <meta property="og:type" content="article">
@@ -269,7 +270,7 @@
 <table><caption>Following a revision request in the dedicated-reviewer team on Omni-MATH</caption>
 <thead><tr><th scope="col">What the trace shows</th><th scope="col">Observed rate</th></tr></thead>
 <tbody><tr><td>Revision requests directed at a wrong answer</td><td>1,992 / 2,663 (74.8%)</td></tr>
-<tr><td>Correct next actor answers among eligible, labeled follow-ups to requests on a wrong answer</td><td>13 / 362 (3.6%)</td></tr></tbody></table>
+<tr><td>Correct replies when an agent answered a revision request on a wrong answer before a system update, and the reply had a correctness label</td><td>13 / 362 (3.6%)</td></tr></tbody></table>
 <p class="detail-links"><a href="https://github.com/ChihHsuan-Yang/NeurIPS26_Precise-but-Uncoupled#reproduce-the-process-table">Reproduce the table ↗</a><a href="https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled">Explore the data ↗</a></p>
 </section>
 <section class="reading" id="abstract" aria-labelledby="abstract-heading"><h2 id="abstract-heading">Abstract</h2><p>An accurate reviewer can identify a wrong answer without helping the system fix it. We study this separation in multi-agent reasoning by measuring three stages: reviewer detection, subsequent answer change, and successful repair. Our primary experiment compares four protocols on 4,181 Omni-MATH problems; additional analyses cover two actor families and five math and science benchmarks. With GPT-OSS actors on Omni-MATH, a planner–executor–reviewer pipeline (PER) reaches 85.2% final accuracy, compared with 89.2% for broadcast deliberation. A trace audit finds that 74.8% of PER revision requests target wrong answers. Among the next actor responses to such requests with correctness labels, only 3.6% are correct. We distinguish these immediate actor responses from system updates to the shared candidate, which produce different uptake statistics. Cross-setting results show that protocol rankings vary; evaluator replays and independent executions check the primary outcome comparison. The practical takeaway is to evaluate corrective feedback through detection, answer response, and verified repair, with the transition and denominator specified at each stage.</p></section>
