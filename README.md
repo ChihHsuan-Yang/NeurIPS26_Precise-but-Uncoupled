@@ -17,7 +17,7 @@ pip install -r requirements.txt
 make reproduce-analysis
 ```
 
-Use the [metric definitions](docs/METRICS.md) to apply the measures to other agent traces. The [reproduction guide](docs/REPRODUCIBILITY.md) covers offline results and new model runs. The [artifact map](docs/PAPER_TO_ARTIFACT_MAP.md) identifies the inputs behind the reported analyses.
+See [how to evaluate a reviewer agent](https://chihhsuan-yang.github.io/NeurIPS26_Precise-but-Uncoupled/#reviewer-agent) for the measured example. Use the [metric definitions](docs/METRICS.md) to apply the measures to other agent traces. The [reproduction guide](docs/REPRODUCIBILITY.md) covers offline results and new model runs. The [artifact map](docs/PAPER_TO_ARTIFACT_MAP.md) identifies the inputs behind the reported analyses.
 
 The [dataset](https://huggingface.co/datasets/AgentsSci/NeurIPS26_Precise-but-Uncoupled) contains outcomes and review transitions for math and science reasoning benchmarks. Use the stated transition, denominator and label coverage when comparing results. Missing cost values are unavailable. Legacy absolute token and call totals and the dependent cost thresholds are withdrawn. See [measurement limits](docs/LIMITATIONS.md).
 
